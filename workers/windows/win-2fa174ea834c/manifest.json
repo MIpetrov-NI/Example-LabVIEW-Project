@@ -10,9 +10,9 @@
   "worker_layer": "repo-vipc-layer",
   "copied_from_base": false,
   "image_ref": "ghcr.io/mipetrov-ni/example-labview-project-labview:win-2fa174ea834c",
-  "build_date": "2026-12-01T23:24:26Z",
+  "build_date": "2027-01-01T12:59:42Z",
   "git_sha": "54e0d768cd86e3c01390472ff4fa738abf150bbe",
-  "run_url": "https://github.com/MIpetrov-NI/Example-LabVIEW-Project/actions/runs/46756760284",
+  "run_url": "https://github.com/MIpetrov-NI/Example-LabVIEW-Project/actions/runs/53135869114",
   "vipc": [
     {
       "file": "ci-tooling.vipc",
